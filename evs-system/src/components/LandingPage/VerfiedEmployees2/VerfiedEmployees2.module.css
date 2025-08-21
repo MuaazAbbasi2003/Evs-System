@@ -1,0 +1,171 @@
+.mainDiv {
+  width: 100vw;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.InsideDiv {
+  width: 85%;
+  height: 90%;
+  background-color: white;
+  display: flex;
+  gap: 5%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.picDiv {
+  width: 47.5%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.picDiv img {
+  width: 85%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.headingDiv {
+  width: 47.5%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.h1 {
+  width: 80%;
+  font-size: 50px;
+  color: rgb(0, 0, 0);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.h1 strong {
+  color: #306bc0;
+}
+
+.box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.imag1 {
+  width: 100%;
+  height: 100%;
+}
+
+.span1 {
+  margin-top: 20px;
+  width: 100%;
+}
+.span1 strong {
+  margin-left: 10px;
+  font-size: 20px;
+}
+
+.para1 {
+  width: 90%;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Large tablets / smaller desktops */
+@media (max-width: 1200px) {
+  .h1 {
+    font-size: 42px;
+  }
+  .span1 strong {
+    font-size: 18px;
+  }
+  .para1 {
+    font-size: 15px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .mainDiv {
+    height: auto;
+    padding: 40px 0;
+  }
+  .InsideDiv {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    height: auto;
+  }
+  .picDiv,
+  .headingDiv {
+    width: 100%;
+    height: auto;
+    align-items: center;
+    text-align: center;
+  }
+  .picDiv img {
+    width: 70%;
+    height: auto;
+  }
+  .h1 {
+    font-size: 36px;
+  }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .InsideDiv {
+    width: 90%;
+    gap: 20px;
+  }
+  .picDiv img {
+    width: 80%;
+  }
+  .h1 {
+    font-size: 28px;
+  }
+  .span1 strong {
+    font-size: 16px;
+  }
+  .para1 {
+    font-size: 14px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .InsideDiv {
+    width: 95%;
+    padding: 15px;
+  }
+  .picDiv img {
+    width: 100%;
+  }
+  .h1 {
+    font-size: 22px;
+  }
+  .span1 strong {
+    font-size: 14px;
+  }
+  .para1 {
+    font-size: 13px;
+  }
+}
+
+/* Very Small (320px - iPhone SE) */
+@media (max-width: 360px) {
+  .h1 {
+    font-size: 18px;
+  }
+  .para1 {
+    font-size: 12px;
+  }
+}

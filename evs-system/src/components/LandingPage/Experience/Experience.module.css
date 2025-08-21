@@ -1,0 +1,137 @@
+.mainDiv {
+  width: 100vw;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.head {
+  width: 80%;
+  margin-top: 30px;
+}
+
+.head h1 {
+  font-size: 3rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.head p {
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.head strong {
+  color: #306bc0;
+}
+
+.cards {
+  width: 86%;
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+  gap: 2.5%;
+  justify-content: center;
+}
+
+.card1 {
+  flex: 1 1 30%; /* makes it flexible */
+  max-width: 32%; /* on large screens show 3 cards */
+  min-width: 250px; /* prevents too small cards */
+  height: auto;
+  background-color: white;
+  border-radius: 20px;
+  border: 2px solid #00cc83;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.card1:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border-color: #009966;
+}
+
+.cardTop {
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 20px 20px 0 0;
+}
+
+.cardTop img {
+  width: 50px;
+  height: 50px;
+  margin-left: 5px;
+}
+
+.cardTop strong {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.cardbottom {
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardbottom p {
+  text-align: left;
+  width: 90%;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* 📱 Responsiveness */
+@media (max-width: 1024px) {
+  .head h1 {
+    font-size: 2.5rem;
+  }
+
+  .head p {
+    font-size: 1.1rem;
+  }
+
+  .card1 {
+    max-width: 45%; /* 2 cards per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .head h1 {
+    font-size: 2rem;
+  }
+
+  .cards {
+    gap: 20px;
+  }
+
+  .card1 {
+    max-width: 100%; /* 1 card per row */
+  }
+}
+
+@media (max-width: 480px) {
+  .head h1 {
+    font-size: 1.6rem;
+  }
+
+  .head p {
+    font-size: 1rem;
+  }
+
+  .cardTop strong {
+    font-size: 1.2rem;
+  }
+}

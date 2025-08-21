@@ -1,0 +1,428 @@
+.main {
+  width: 98.5vw;
+  height: 100px;
+  opacity: 1;
+  background: var(--Gray-gray-100, #f4f4f4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.first-content {
+  width: 304px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.first-content-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #00cc83;
+  flex-shrink: 0;
+}
+
+.first-content h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.second-content {
+  width: 318px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.second-content h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.subscribe-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.subscribe-input-container {
+  position: relative;
+  width: 400px;
+  min-width: 0;
+}
+
+.subscribe-input {
+  width: 100%;
+  height: 56px;
+  border-radius: 8px;
+  padding: 0 50px 0 15px;
+  font-size: 16px;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  padding-left: 50px;
+}
+
+.subscribe-input-container img {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+
+.subscribe-button {
+  width: 189px;
+  height: 56px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #00cc83;
+  color: #ffffff;
+  flex-shrink: 0;
+  border: 0;
+}
+
+.subscribe-button:hover {
+  background: #e0e0e0;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1600px) {
+  .subscribe-input-container {
+    width: 350px;
+  }
+
+  .subscribe-button {
+    width: 160px;
+    font-size: 16px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .subscribe-input-container {
+    width: 300px;
+  }
+
+  .subscribe-button {
+    width: 140px;
+    font-size: 15px;
+  }
+
+  .first-content {
+    width: 250px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .main {
+    padding: 0 15px;
+    gap: 10px;
+  }
+
+  .subscribe-input-container {
+    width: 250px;
+  }
+
+  .subscribe-button {
+    width: 120px;
+    font-size: 14px;
+    height: 50px;
+  }
+
+  .subscribe-input {
+    height: 50px;
+    font-size: 14px;
+  }
+
+  .first-content {
+    width: 220px;
+  }
+
+  .second-content {
+    width: 250px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 992px) {
+  .main {
+    padding: 0 10px;
+    gap: 8px;
+  }
+
+  .subscribe-input-container {
+    width: 200px;
+  }
+
+  .subscribe-button {
+    width: 100px;
+    font-size: 12px;
+    height: 45px;
+    padding: 0 10px;
+  }
+
+  .subscribe-input {
+    height: 45px;
+    font-size: 13px;
+    padding-left: 40px;
+  }
+
+  .subscribe-input-container img {
+    width: 20px;
+    height: 20px;
+    left: 12px;
+  }
+
+  .first-content {
+    width: 180px;
+    gap: 6px;
+  }
+
+  .first-content-logo {
+    width: 25px;
+    height: 25px;
+  }
+
+  .second-content {
+    width: 200px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 15px;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .first-content,
+  .second-content {
+    width: 100%;
+    justify-content: center;
+    order: 1;
+  }
+
+  .subscribe-container {
+    width: 100%;
+    justify-content: center;
+    order: 2;
+    margin-top: 10px;
+  }
+
+  .subscribe-input-container {
+    width: 60%;
+    max-width: 300px;
+  }
+
+  .subscribe-button {
+    width: 30%;
+    max-width: 120px;
+    font-size: 12px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 16px;
+    text-align: center;
+    white-space: normal;
+    overflow: visible;
+  }
+}
+
+/* FIXED: 550px to 370px range - Center paragraph issues */
+@media (max-width: 550px) {
+  .main {
+    padding: 12px 8px;
+    gap: 12px;
+  }
+
+  .first-content,
+  .second-content {
+    width: 100%;
+    padding: 0 5px;
+    box-sizing: border-box;
+  }
+
+  .second-content {
+    order: 1;
+    margin-bottom: 5px;
+  }
+
+  .first-content {
+    order: 2;
+    margin-bottom: 5px;
+  }
+
+  .subscribe-container {
+    order: 3;
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5px;
+  }
+
+  .subscribe-input-container {
+    width: 100%;
+    max-width: none;
+  }
+
+  .subscribe-button {
+    width: 100%;
+    max-width: none;
+    font-size: 12px;
+    height: 42px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 14px;
+    line-height: 1.3;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow: visible;
+    text-overflow: clip;
+    padding: 0 5px;
+  }
+
+  .subscribe-input {
+    height: 42px;
+    font-size: 12px;
+    padding-left: 35px;
+  }
+
+  .subscribe-input-container img {
+    width: 18px;
+    height: 18px;
+    left: 10px;
+  }
+}
+
+@media (max-width: 470px) {
+  .main {
+    padding: 10px 5px;
+    gap: 8px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 13px;
+    line-height: 1.2;
+    padding: 0 3px;
+  }
+
+  .subscribe-button {
+    height: 40px;
+    font-size: 11px;
+  }
+
+  .subscribe-input {
+    height: 40px;
+    font-size: 11px;
+    padding-left: 32px;
+  }
+
+  .subscribe-input-container img {
+    width: 16px;
+    height: 16px;
+    left: 8px;
+  }
+
+  .first-content-logo {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 370px) {
+  .main {
+    padding: 8px 3px;
+    gap: 6px;
+  }
+
+  .first-content h1,
+  .second-content h1 {
+    font-size: 12px;
+    line-height: 1.1;
+  }
+
+  .subscribe-button {
+    height: 38px;
+    font-size: 10px;
+  }
+
+  .subscribe-input {
+    height: 38px;
+    font-size: 10px;
+    padding-left: 30px;
+  }
+
+  .subscribe-input-container img {
+    width: 14px;
+    height: 14px;
+    left: 6px;
+  }
+
+  .first-content-logo {
+    width: 20px;
+    height: 20px;
+  }
+
+  .first-content {
+    gap: 4px;
+  }
+}

@@ -1,0 +1,385 @@
+/* Import Montserrat font weights */
+@import '@fontsource/montserrat/400.css';
+@import '@fontsource/montserrat/500.css';
+@import '@fontsource/montserrat/600.css';
+
+.footer-main {
+  width: 98.5vw;
+  height: auto;
+  background: #011F4B;
+  display: flex;
+  border: 2px solid black;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.footer-text {
+  display: flex;
+  gap: 15px;
+  width: 450px;
+  height: 50px;
+  margin-top: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.By h1,
+.line h1,
+.name-text h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+  margin: 0;
+  padding: 5px;
+}
+
+.By {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  height: 48px;
+}
+
+.name-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+}
+
+.logo-circle {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #00CC83;
+}
+
+.para {
+  width: 799px;
+  opacity: 1;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.para p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+  margin: 0;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+}
+
+.links-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.links {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  text-decoration: underline;
+  color: white;
+  text-decoration-thickness: 1px;
+  transition: opacity 0.3s ease;
+}
+
+.links:hover {
+  opacity: 0.8;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1600px) {
+  .footer-text {
+    width: 400px;
+  }
+  
+  .para {
+    width: 700px;
+  }
+  
+  .By h1,
+  .line h1,
+  .name-text h1 {
+    font-size: 28px;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 22px;
+    line-height: 30px;
+  }
+  
+  .links {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .footer-text {
+    width: 350px;
+  }
+  
+  .para {
+    width: 650px;
+  }
+  
+  .By h1,
+  .line h1,
+  .name-text h1 {
+    font-size: 26px;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  
+  .links {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .footer-main {
+    padding: 30px 15px;
+  }
+  
+  .footer-text {
+    width: 320px;
+    height: 45px;
+  }
+  
+  .para {
+    width: 600px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+  }
+  
+  .By h1,
+  .line h1,
+  .name-text h1 {
+    font-size: 24px;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  
+  .links {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  
+  .links-container {
+    margin-top: 25px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 992px) {
+  .footer-main {
+    padding: 25px 10px;
+  }
+  
+  .footer-text {
+    width: 280px;
+    height: 40px;
+    gap: 12px;
+  }
+  
+  .para {
+    width: 500px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .By h1,
+  .line h1,
+  .name-text h1 {
+    font-size: 22px;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  
+  .links {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  
+  .logo-circle {
+    width: 17px;
+    height: 17px;
+  }
+  
+  .links-container {
+    margin-top: 20px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-main {
+    padding: 20px 15px;
+    height: auto;
+  }
+  
+  .footer-text {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .para {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .By h1,
+  .line h1,
+  .name-text h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 15px;
+    line-height: 22px;
+  }
+  
+  .links {
+    font-size: 15px;
+    line-height: 22px;
+  }
+  
+  .links-container {
+    margin-top: 15px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer-main {
+    padding: 15px 10px;
+  }
+  
+  .footer-text {
+    flex-direction: column;
+    gap: 5px;
+    height: auto;
+  }
+  
+  .line {
+    display: none;
+  }
+  
+  .para {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  
+  .By h1,
+  .name-text h1 {
+    font-size: 18px;
+  }
+  
+  .links {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  
+  .copyright {
+    margin-top: 15px;
+  }
+  
+  .links-container {
+    margin-top: 15px;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 370px) {
+  .footer-main {
+    padding: 12px 8px;
+  }
+  
+  .By h1,
+  .name-text h1 {
+    font-size: 16px;
+  }
+  
+  .para p,
+  .copyright {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .links {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .logo-circle {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .footer-text {
+    gap: 3px;
+  }
+  
+  .links-container {
+    gap: 5px;
+  }
+}
